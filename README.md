@@ -1,2 +1,3 @@
 # .github
-Public profile of the StellarBladeOnline organization
+
+The public profile of the StellarBladeOnline organization: `profile/README.md`.
